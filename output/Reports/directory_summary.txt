@@ -1,0 +1,15 @@
+Directory Summary - 2025-12-08 20:21:28
+==================================================
+
+PHOTOS FOLDER:
+------------------------------
+  Photos\2023\2023_12_December: 1 files
+  Photos\2024\2024_01_January: 2 files
+  Photos\2024\2024_03_March: 2 files
+  Photos\Misc: 1 files
+
+  Total photos: 6
+
+DUPLICATES FOLDER:
+------------------------------
+  Duplicates: 2 files

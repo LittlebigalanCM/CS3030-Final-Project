@@ -1,0 +1,9 @@
+Duplicate Report - 2025-12-08 20:21:28
+==================================================
+
+Found 2 duplicate files.
+
+DUPLICATE                                                    ORIGINAL
+------------------------------------------------------------ ----------------------------------------
+C:\Users\cmart\OneDrive\Documents\2-School\Weber State\2025 Fall Semester\CS 3030\finalproject-cmartinweber\src\..\test_photos\family\birthday.jpg C:\Users\cmart\OneDrive\Documents\2-School\Weber State\2025 Fall Semester\CS 3030\finalproject-cmartinweber\src\..\test_photos\downloads\birthday_backup.jpg
+C:\Users\cmart\OneDrive\Documents\2-School\Weber State\2025 Fall Semester\CS 3030\finalproject-cmartinweber\src\..\test_photos\vacation\beach1.jpg C:\Users\cmart\OneDrive\Documents\2-School\Weber State\2025 Fall Semester\CS 3030\finalproject-cmartinweber\src\..\test_photos\downloads\beach1_copy.jpg

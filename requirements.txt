@@ -1,0 +1,3 @@
+# List Python package dependencies for the automation project here when known.
+Pillow
+pillow-heif

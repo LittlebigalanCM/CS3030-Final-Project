@@ -1,0 +1,53 @@
+name: Final Project Autograding
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify required files exist
+        run: |
+          REQUIRED_FILES=(
+            "setup.sh"
+            "requirements.txt"
+            "README.md"
+            "reflection.md"
+            "src/automation.py"
+          )
+
+          for file in "${REQUIRED_FILES[@]}"; do
+            if [ ! -f "$file" ]; then
+              echo "❌ Missing required file: $file"
+              exit 1
+            fi
+            echo "✔ Found $file"
+          done
+
+      - name: Verify output directory exists
+        run: |
+          if [ ! -d "output" ]; then
+            echo "❌ Missing required directory: output/"
+            exit 1
+          fi
+          echo "✔ Found output/ directory"
+
+      - name: Verify output directory contains at least one file
+        run: |
+          COUNT=$(ls -1 output 2>/dev/null | wc -l)
+          if [ "$COUNT" -eq 0 ]; then
+            echo "❌ No files found inside output/. Make sure your script generates output and that you committed the file(s)."
+            exit 1
+          fi
+
+          echo "✔ Found $COUNT file(s) inside output/"
+
+      - name: All checks passed
+        run: echo "🟢 Final project repo structure looks good!"

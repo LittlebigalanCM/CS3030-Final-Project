@@ -1,0 +1,12 @@
+### Answer the following questions
+
+- What you built
+- What worked well
+- What was challenging
+- How this reflects your growth in Bash/Python
+- If you used any AI tools, briefly describe how (not what you prompted)
+
+I decided to build something that was a bit different than my previous AI assignments. On all of those I made something and related it back to cybersecurity since that is what I am going into. This assignment I wanted to have something that would relate to my personal life as well as maybe work as a system administrator. I always enjoy prompting multiple AI's and to get different ideas as they all come up with something uniquely different. Multiple of them suggested a file sorter. This lead me to think back to how I previously made a python script to sort my photos as I take a lot of them and they sit in a huge file folder that either I have to manually sort or have code do it. My other python script worked but it definitely had some flaws. What I learned in this class helped me see a lot better way to do it this time and I have learned a lot since last time. Last time I didn't know about hashing to compare files and I also didn't know about directory walking so I had to just copy all files into one folder which was also a pain. I fixed both of these issues and added them into this script to make it the most effective version I have made so far. Also while going through this and thinking about how it could be used to backup log files and things like that on a server or something like that I realized that it would also be useful to provide a way to backup the files and keep those backups to preserve the file structure as it was before the script ran. In a real environment you could use Bash to schedule this to run multiple times over and over and you could also automate it to delete and remove old backups to save space. I didn't feel like these were needed for this project, but it would be super easy to add in the future. I used AI for questions that I had about the scripting. I did choose to keep most of it in python rather than doing more in bash as I am a lot more comfortable with python. Overall I didn't run into any major isssues that were difficult. This was a cool project that really let me see my growth in scripting as a whole.
+
+### Link your video demonstration/overview
+https://1533221.mediaspace.kaltura.com/media/FinalProjectVideo/1_t2u4w5ac
